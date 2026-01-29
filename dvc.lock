@@ -1,0 +1,32 @@
+schema: '2.0'
+stages:
+  download:
+    cmd: python stages/01_download.py
+    deps:
+    - path: stages/01_download.py
+      hash: md5
+      md5: a512ed5079ccd5468022a46b7caa88fb
+      size: 1296
+    outs:
+    - path: download
+      hash: md5
+      md5: 7258bbe1538dc1cc5a3e8bcf49f799fe.dir
+      size: 42231816
+      nfiles: 1
+  build:
+    cmd: python stages/02_build.py
+    deps:
+    - path: download
+      hash: md5
+      md5: 7258bbe1538dc1cc5a3e8bcf49f799fe.dir
+      size: 42231816
+      nfiles: 1
+    - path: stages/02_build.py
+      hash: md5
+      md5: 4e34615ef58c592ea393d3030190b982
+      size: 3426
+    outs:
+    - path: brick/data.parquet
+      hash: md5
+      md5: b441bf0fd28a6364454f46c8bea8b622
+      size: 13771368

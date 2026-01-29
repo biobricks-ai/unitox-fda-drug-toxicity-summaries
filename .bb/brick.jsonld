@@ -1,0 +1,24 @@
+{
+  "@context": [
+    "http://www.w3.org/ns/csvw",
+    {
+      "schema": "https://schema.org/",
+      "dcat": "http://www.w3.org/ns/dcat#",
+      "dcterms": "http://purl.org/dc/terms/",
+      "prov": "http://www.w3.org/ns/prov#"
+    }
+  ],
+  "@type": "schema:Dataset",
+  "schema:name": "unitox-fda-drug-toxicity-summaries",
+  "schema:description": "UniTox is a unified dataset of 2,418 FDA-approved drugs with drug-induced toxicity summaries and ratings across eight toxicity types: cardiotoxicity, hepatotoxicity, nephrotoxicity, neurotoxicity, respiratory toxicity, gastrointestinal toxicity, skin toxicity, and reproductive toxicity. Data was curated from FDA labels using GPT-4o. This dataset provides a valuable resource for predictive toxicology and drug safety analysis, offering structured ratings and textual summaries extracted from approved drug labels.",
+  "schema:keywords": ["toxicology", "FDA", "drug safety", "hepatotoxicity", "cardiotoxicity", "nephrotoxicity", "neurotoxicity", "LLM curation"],
+  "dcterms:license": "https://creativecommons.org/licenses/by/4.0/",
+  "schema:dateCreated": "2026-01-29",
+  "schema:version": "1.0.0",
+  "schema:creator": {"@type": "schema:Organization", "schema:name": "BioBricks.ai"},
+  "dcat:distribution": [{
+    "@type": "dcat:Distribution",
+    "dcat:downloadURL": "brick/data.parquet",
+    "dcat:mediaType": "application/x-parquet"
+  }]
+}

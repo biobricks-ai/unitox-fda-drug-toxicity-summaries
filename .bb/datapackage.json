@@ -1,0 +1,165 @@
+{
+  "@context": "http://www.w3.org/ns/csvw",
+  "tables": [
+    {
+      "url": "brick/data.parquet",
+      "tableSchema": {
+        "columns": [
+          {
+            "name": "generic_name",
+            "titles": "Generic Name",
+            "dc:description": "Generic name of the FDA-approved drug",
+            "datatype": "string"
+          },
+          {
+            "name": "cardiotoxicity_reasoning",
+            "titles": "Cardiotoxicity Reasoning",
+            "dc:description": "Explanation/Reasoning for Heart toxicity classification extracted from label",
+            "datatype": "string"
+          },
+          {
+            "name": "cardiotoxicity_ternary_rating",
+            "titles": "Cardiotoxicity Ternary Rating",
+            "dc:description": "Ternary rating for Heart toxicity (e.g., High, Medium, Low/None)",
+            "datatype": "string"
+          },
+          {
+            "name": "cardiotoxicity_binary_rating",
+            "titles": "Cardiotoxicity Binary Rating",
+            "dc:description": "Binary rating for Heart toxicity (1=Toxic, 0=Non-toxic)",
+            "datatype": "string"
+          },
+          {
+            "name": "dermatologicaltoxicity_reasoning",
+            "titles": "Dermatological Toxicity Reasoning",
+            "dc:description": "Explanation/Reasoning for Skin toxicity classification extracted from label",
+            "datatype": "string"
+          },
+          {
+            "name": "dermatologicaltoxicity_ternary_rating",
+            "titles": "Dermatological Toxicity Ternary Rating",
+            "dc:description": "Ternary rating for Skin toxicity (e.g., High, Medium, Low/None)",
+            "datatype": "string"
+          },
+          {
+            "name": "dermatologicaltoxicity_binary_rating",
+            "titles": "Dermatological Toxicity Binary Rating",
+            "dc:description": "Binary rating for Skin toxicity (1=Toxic, 0=Non-toxic)",
+            "datatype": "string"
+          },
+          {
+            "name": "hematologicaltoxicity_reasoning",
+            "titles": "Hematological Toxicity Reasoning",
+            "dc:description": "Explanation/Reasoning for Blood toxicity classification extracted from label",
+            "datatype": "string"
+          },
+          {
+            "name": "hematologicaltoxicity_ternary_rating",
+            "titles": "Hematological Toxicity Ternary Rating",
+            "dc:description": "Ternary rating for Blood toxicity (e.g., High, Medium, Low/None)",
+            "datatype": "string"
+          },
+          {
+            "name": "hematologicaltoxicity_binary_rating",
+            "titles": "Hematological Toxicity Binary Rating",
+            "dc:description": "Binary rating for Blood toxicity (1=Toxic, 0=Non-toxic)",
+            "datatype": "string"
+          },
+          {
+            "name": "infertility_reasoning",
+            "titles": "Infertility Reasoning",
+            "dc:description": "Explanation/Reasoning for Reproductive toxicity/Infertility classification extracted from label",
+            "datatype": "string"
+          },
+          {
+            "name": "infertility_ternary_rating",
+            "titles": "Infertility Ternary Rating",
+            "dc:description": "Ternary rating for Reproductive toxicity/Infertility (e.g., High, Medium, Low/None)",
+            "datatype": "string"
+          },
+          {
+            "name": "infertility_binary_rating",
+            "titles": "Infertility Binary Rating",
+            "dc:description": "Binary rating for Reproductive toxicity/Infertility (1=Toxic, 0=Non-toxic)",
+            "datatype": "string"
+          },
+          {
+            "name": "livertoxicity_reasoning",
+            "titles": "Liver Toxicity Reasoning",
+            "dc:description": "Explanation/Reasoning for Hepatotoxicity classification extracted from label",
+            "datatype": "string"
+          },
+          {
+            "name": "livertoxicity_ternary_rating",
+            "titles": "Liver Toxicity Ternary Rating",
+            "dc:description": "Ternary rating for Hepatotoxicity (e.g., High, Medium, Low/None)",
+            "datatype": "string"
+          },
+          {
+            "name": "livertoxicity_binary_rating",
+            "titles": "Liver Toxicity Binary Rating",
+            "dc:description": "Binary rating for Hepatotoxicity (1=Toxic, 0=Non-toxic)",
+            "datatype": "string"
+          },
+          {
+            "name": "ototoxicity_reasoning",
+            "titles": "Ototoxicity Reasoning",
+            "dc:description": "Explanation/Reasoning for Ear/Hearing toxicity classification extracted from label",
+            "datatype": "string"
+          },
+          {
+            "name": "ototoxicity_ternary_rating",
+            "titles": "Ototoxicity Ternary Rating",
+            "dc:description": "Ternary rating for Ear/Hearing toxicity (e.g., High, Medium, Low/None)",
+            "datatype": "string"
+          },
+          {
+            "name": "ototoxicity_binary_rating",
+            "titles": "Ototoxicity Binary Rating",
+            "dc:description": "Binary rating for Ear/Hearing toxicity (1=Toxic, 0=Non-toxic)",
+            "datatype": "string"
+          },
+          {
+            "name": "pulmonarytoxicity_reasoning",
+            "titles": "Pulmonary Toxicity Reasoning",
+            "dc:description": "Explanation/Reasoning for Lung/Respiratory toxicity classification extracted from label",
+            "datatype": "string"
+          },
+          {
+            "name": "pulmonarytoxicity_ternary_rating",
+            "titles": "Pulmonary Toxicity Ternary Rating",
+            "dc:description": "Ternary rating for Lung/Respiratory toxicity (e.g., High, Medium, Low/None)",
+            "datatype": "string"
+          },
+          {
+            "name": "pulmonarytoxicity_binary_rating",
+            "titles": "Pulmonary Toxicity Binary Rating",
+            "dc:description": "Binary rating for Lung/Respiratory toxicity (1=Toxic, 0=Non-toxic)",
+            "datatype": "string"
+          },
+          {
+            "name": "renaltoxicity_reasoning",
+            "titles": "Renal Toxicity Reasoning",
+            "dc:description": "Explanation/Reasoning for Kidney/Nephrotoxicity classification extracted from label",
+            "datatype": "string"
+          },
+          {
+            "name": "renaltoxicity_ternary_rating",
+            "titles": "Renal Toxicity Ternary Rating",
+            "dc:description": "Ternary rating for Kidney/Nephrotoxicity (e.g., High, Medium, Low/None)",
+            "datatype": "string"
+          },
+          {
+            "name": "renaltoxicity_binary_rating",
+            "titles": "Renal Toxicity Binary Rating",
+            "dc:description": "Binary rating for Kidney/Nephrotoxicity (1=Toxic, 0=Non-toxic)",
+            "datatype": "string"
+          }
+        ],
+        "primaryKey": "generic_name",
+        "aboutUrl": "{generic_name}"
+      }
+    }
+  ],
+  "dc:conformsTo": "http://www.w3.org/ns/csvw"
+}

@@ -1,0 +1,24 @@
+{
+  "@context": {
+    "prov": "http://www.w3.org/ns/prov#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "schema": "https://schema.org/"
+  },
+  "@type": "prov:Entity",
+  "prov:wasGeneratedBy": {
+    "@type": "prov:Activity",
+    "prov:wasAssociatedWith": "BioBricks.ai Agentic Builder",
+    "prov:startedAtTime": "2026-01-29T00:00:00Z"
+  },
+  "prov:wasDerivedFrom": {
+    "@type": "prov:Entity",
+    "schema:url": "https://zenodo.org/records/14042913",
+    "schema:name": "UniTox: Unified Dataset of Drug-Induced Toxicity from FDA Labels",
+    "dcterms:publisher": "Zenodo",
+    "dcterms:issued": "2024",
+    "dcterms:license": "https://creativecommons.org/licenses/by/4.0/",
+    "schema:citation": "UniTox Authors. (2024). UniTox: Unified Dataset of Drug-Induced Toxicity from FDA Labels. Zenodo. https://doi.org/10.5281/zenodo.14042913"
+  },
+  "dcterms:accessRights": "Public",
+  "prov:generatedAtTime": "2026-01-29T00:00:00Z"
+}
