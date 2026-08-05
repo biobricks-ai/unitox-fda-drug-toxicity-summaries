@@ -1,0 +1,43 @@
+{
+  "@context": "../../context/source.context.jsonld",
+  "@type": "dcat:Dataset",
+  "@id": "https://biobricks.ai/bricks/unitox-fda-drug-toxicity-summaries",
+  "dcterms:title": "UniTox: Unified Dataset of Drug-Induced Toxicity from FDA Labels",
+  "dcterms:description": "Unified dataset of 2,418 FDA-approved drugs with drug-induced toxicity summaries and ternary/binary ratings across eight toxicity types (cardiotoxicity, dermatological, hematological, infertility/reproductive, liver, ototoxicity, pulmonary, renal), curated from FDA drug labels using GPT-4o. Built from the UniTox dataset published on Zenodo (record 14042913) by Silberg, Simon, Swanson and Zou (Stanford University).",
+  "dcterms:license": "https://creativecommons.org/licenses/by/4.0/",
+  "biobricks:licenseName": "CC BY 4.0",
+  "biobricks:licenseClass": "attribution",
+  "biobricks:merckCommercialUse": "conditional",
+  "dcterms:creator": "Silberg, Jake; Simon, Elana; Swanson, Kyle; Zou, James (Stanford University)",
+  "dcterms:publisher": "Zenodo",
+  "dcterms:identifier": "https://doi.org/10.5281/zenodo.14042913",
+  "biobricks:licenseEvidence": [
+    {
+      "source": "stages/01_download.py",
+      "quote": "record_id = \"14042913\"; api_url = f\"https://zenodo.org/api/records/{record_id}\"",
+      "confidence": "high"
+    },
+    {
+      "source": "https://zenodo.org/records/14042913",
+      "quote": "License: Creative Commons Attribution 4.0 International. \"The Creative Commons Attribution license allows re-distribution and re-use of a licensed work on the condition that the creator is appropriately credited.\"",
+      "confidence": "high"
+    },
+    {
+      "source": ".bb/provenance.jsonld",
+      "quote": "\"schema:url\": \"https://zenodo.org/records/14042913\", ... \"dcterms:license\": \"https://creativecommons.org/licenses/by/4.0/\"",
+      "confidence": "high"
+    }
+  ],
+  "biobricks:reviewed": false,
+  "biobricks:reviewNotes": "Determined by annotation agent (Claude Opus). The download stage pulls Zenodo record 14042913; the Zenodo landing page explicitly states the license is Creative Commons Attribution 4.0 International (CC BY 4.0). CC BY is redistributable with attribution => licenseClass=attribution, merckCommercialUse=conditional (attribution obligation). Human should confirm attribution string/citation requirements are propagated in the deployment.",
+  "prov:wasDerivedFrom": [
+    {
+      "@type": "dcat:Dataset",
+      "@id": "https://zenodo.org/records/14042913",
+      "dcterms:title": "UniTox: Unified Dataset of Drug-Induced Toxicity from FDA Labels",
+      "dcterms:license": "https://creativecommons.org/licenses/by/4.0/",
+      "dcat:downloadURL": "https://zenodo.org/records/14042913/files/UniTox.csv?download=1",
+      "dcterms:publisher": "Zenodo"
+    }
+  ]
+}
